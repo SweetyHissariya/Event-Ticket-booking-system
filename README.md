@@ -42,11 +42,15 @@ Kafka + Zookeeper: Messaging between services
 ## Build Docker images for all microservices
 
 docker build -t eureka-server ./eureka-server
+
 docker build -t user-registration-service ./user-registration-service
+
 docker build -t event-service ./event-service
+
 docker build -t ticket-booking-service ./ticket-booking-service
 
 ## Start all services using Docker Compose
 
 docker-compose up -d
+
 
